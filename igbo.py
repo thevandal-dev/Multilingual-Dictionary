@@ -3,7 +3,7 @@
 # Matric number:BHU/26/04/09/0029
 # Language:Igbo
 igbo_dictionary={"good morning": "ụtụtụ ọma","thank you":"Daalu", "water":"Mmri","food":"Nri","house":"ụlọ","child":"Nwa","book":"akwụkwọ","come":"Bia","go":"Gaa","welcome":"Nnọọ"}
-print("Welcome to the english-igbo dictionary")
+print("Welcome to the English-Igbo-Dictionary")
 word=input("enter an english word:")
 if word=="good morning":
  print("igbo translation: ụtụtụ ọma")
