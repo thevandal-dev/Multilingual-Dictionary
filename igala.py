@@ -27,4 +27,3 @@ elif word=="child":
  print("word it english: Omo.") 
 else:
     print("word not in dictionary.")
-

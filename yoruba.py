@@ -27,3 +27,4 @@ elif word=="child":
     print("word in yoruba:Omo.")
 else:  
    print("word not in dictionary.")
+   print("word not in dictionary.")

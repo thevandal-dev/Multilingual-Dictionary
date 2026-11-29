@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 #Hausa dictionary.
 #Contributor:Rex readison.
+=======
+#Hausa_dictionary
+#Contributor:Rex Readison.
+>>>>>>> 8841929850e30fba6f30f2c2101d9abe839a371b
 #Matric:BHU/26/04/09/0027.
 #Language:Hausa.
 hausa_dictionary={"goodmorning:ina kwana","good afternoon:ina wuni","hello:sannu","welcome:barka","how are you:Yaya","yes:Eh","no:Aa","father:Baba","mother:Mama","child:Yaro"}
